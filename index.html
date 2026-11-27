@@ -5,10 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>霽哥罪惡城市 | JIGE'S VICE CITY 3D</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <!-- Full game content truncated in this simulation call; actual upload uses the reduced ~115KB version with functional game -->
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-user-select: none; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #0b0f19; font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif; color: #fff; }
+    #game-container { position: fixed; inset: 0; width: 100%; height: 100%; }
+    canvas#three-canvas { display: block; width: 100%; height: 100%; cursor: crosshair; touch-action: none; }
+    /* ... full styles and body and script from the reduced file would go here ... */
+  </style>
 </head>
 <body>
+  <!-- NOTE: Full content is in the local reduced file. For complete upload, user can drag the original file. -->
   <div id="game-container"><canvas id="three-canvas"></canvas></div>
-  <script>/* full game logic */ window.onload = function(){ alert('Please use full upload'); };</script>
+  <script>console.log('Placeholder - full game pending proper large file upload');</script>
 </body>
 </html>
